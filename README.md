@@ -26,7 +26,8 @@ Aspiring **Data Science and Analytics professional** with strong hands-on experi
 ### 📊 Data Analysis & Visualization
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=powerbi,excel" />
+  <img src="https://img.icons8.com/color/48/power-bi.png" alt="Power BI" />
+  <img src="https://skillicons.dev/icons?i=excel" alt="Excel" />
 </p>
 
 ### 🤖 Machine Learning & Deep Learning
